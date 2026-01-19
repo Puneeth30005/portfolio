@@ -1,0 +1,314 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+body {
+  max-width: 1400px;
+  background-color: #eeeff1;
+  margin: 0 auto;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  height: 80px;
+
+  .navbarHeading {
+    color: #1a1c20;
+    font-size: 22px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .iconSelectionConatainer {
+    a {
+      margin: 0px 10px;
+      text-decoration: none;
+      color: #1a1c20;
+      span {
+        margin-left: 5px;
+      }
+    }
+
+    .emailBtn {
+      color: #fff;
+      background-color: #1a1c20;
+      padding: 5px 15px;
+      border-radius: 5px;
+    }
+  }
+}
+
+.introsection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  margin: 50px 0;
+  margin-bottom: 100px;
+  gap: 40px;
+
+  .introsection-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+
+    h2 {
+      font-size: 45px;
+    }
+    p {
+      display: block;
+      margin-block-start: 1em;
+      margin-block-end: 1em;
+      margin-inline-start: 0px;
+      margin-inline-end: 0px;
+      unicode-bidi: isolate;
+    }
+    .links {
+      margin-top: 25px;
+
+      a {
+        display: inline-block;
+        padding: 5px 10px;
+        border: 2px solid #4a76ee;
+        border-radius: 5px;
+        margin-right: 10px;
+        margin-bottom: 10px;
+        transition: 0.1s;
+        text-decoration: none;
+        color: #4a76ee;
+      }
+    }
+  }
+
+  .profile-section {
+    img {
+      width: 200px;
+      border-radius: 50%;
+    }
+  }
+}
+
+.skillsection {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 100px;
+  padding: 0px 50px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  h2 {
+    text-align: center;
+    font-size: 35px;
+  }
+  p {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .devskill-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    .cells {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      width: 200px;
+      padding: 10px 20px;
+      margin: 10px;
+      border: 1.5px solid #d3d3d3;
+      border-radius: 5px;
+
+      img {
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+        border-radius: 2px;
+      }
+    }
+  }
+}
+
+.testimonysection {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 100px;
+  padding: 0px 50px;
+
+  h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+  }
+  .testimonycontainer {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+
+    .testimonyimageconatiner {
+      img {
+        width: 180px;
+        height: 180px;
+        overflow: hidden;
+        border-radius: 50%;
+        margin-bottom: 12px;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center;
+        }
+      }
+      .testimonyimgheader {
+        font-weight: 600;
+      }
+      text-align: center;
+    }
+    .testimonytextcontainer {
+      flex: 1;
+    }
+  }
+}
+
+.contactsection {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 100px;
+  padding: 0px 50px;
+
+  h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+  }
+
+  .contactcontainer {
+    display: flex;
+    gap: 50px;
+
+    .contacttextcontainer {
+      flex: 1;
+    }
+    .contactformcontainer {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+
+      input {
+        font-family: "Poppins", sans-serif;
+        border: 2px solid #4a76ee;
+        background-color: transparent;
+        padding: 10px;
+        margin-bottom: 15px;
+        outline: none;
+        /*resize: none;*/
+      }
+      textarea {
+        font-family: "Poppins", sans-serif;
+        border: 2px solid #4a76ee;
+        background-color: transparent;
+        padding: 10px;
+        margin-bottom: 15px;
+        outline: none;
+        resize: none;
+      }
+      button {
+        font-size: 16px;
+        color: #fff;
+        background-color: #4a76ee;
+        border: none;
+        height: 50px;
+        cursor: pointer;
+        transition: 0.1s;
+      }
+    }
+  }
+}
+
+@media (max-width: 740px) {
+  .introsection {
+    flex-direction: column-reverse;
+
+    .introsection-content {
+      h2 {
+        font-size: 30px;
+      }
+    }
+    .profile-section {
+      img {
+        width: 300px;
+      }
+    }
+  }
+
+  .testimonysection {
+    text-align: center;
+    .testimonycontainer {
+      flex-direction: column;
+    }
+  }
+
+  .contactsection {
+    .contactcontainer {
+      flex-direction: column;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0px 20px;
+
+    .iconSelectionConatainer {
+      span {
+        display: none;
+      }
+      .emailBtn {
+        background-color: transparent;
+        padding: 0px;
+        color: #1a1c20;
+      }
+      a {
+        font-size: 22px;
+      }
+    }
+  }
+
+  .introsection {
+    padding: 0px 20px;
+    flex-direction: column-reverse;
+
+    .introsection-content {
+      h2 {
+        font-size: 30px;
+      }
+    }
+  }
+
+  .skillsection {
+    padding: 0px 20px;
+  }
+
+  .testimonysection {
+    padding: 0px 20px;
+    text-align: center;
+    .testimonycontainer {
+      flex-direction: column;
+    }
+  }
+
+  .contactsection {
+    padding: 0px 20px;
+    .contactcontainer {
+      flex-direction: column;
+    }
+  }
+}
